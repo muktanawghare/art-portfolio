@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Muktanand Ramrao Nawghare | Fine Art Portfolio &amp; Academic CV</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-canvas: #FAF8F5;
+      --bg-surface: #FFFFFF;
+      --bg-muted: #F2EDE4;
+      --text-primary: #1E1D1B;
+      --text-secondary: #57534E;
+      --accent-primary: #B35C38;
+      --accent-hover: #944828;
+      --border-subtle: #E6DFD5;
+      --shadow-sm: 0 2px 10px rgba(30, 29, 27, 0.04);
+      --shadow-md: 0 10px 28px rgba(30, 29, 27, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-canvas);
+      color: var(--text-primary);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 600;
+      line-height: 1.2;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Navigation */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(250, 248, 245, 0.94);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      letter-spacing: 0.01em;
+      color: var(--text-primary);
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: var(--accent-primary);
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 1.35rem;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      font-size: 0.88rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: color 0.2s ease;
+    }
+
+    nav a:hover {
+      color: var(--accent-primary);
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 0.6rem;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      padding: 0.62rem 1.2rem;
+      border-radius: 6px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      border: 1px solid transparent;
+    }
+
+    .btn-primary {
+      background-color: var(--accent-primary);
+      color: #FFFFFF;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--accent-hover);
+      transform: translateY(-1px);
+    }
+
+    .btn-outline {
+      background-color: var(--bg-surface);
+      border-color: var(--border-subtle);
+      color: var(--text-primary);
+    }
+
+    .btn-outline:hover {
+      border-color: var(--accent-primary);
+      color: var(--accent-primary);
+    }
+
+    /* Container */
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    /* Hero Section */
+    .hero {
+      padding: 4.2rem 0 3.5rem;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+      gap: 3rem;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-primary);
+      margin-bottom: 0.75rem;
+    }
+
+    .hero h1 {
+      font-size: clamp(2.35rem, 4.2vw, 3.55rem);
+      color: var(--text-primary);
+      margin-bottom: 0.4rem;
+    }
+
+    .hero-hindi {
+      font-size: 1.15rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.2rem;
+      font-weight: 500;
+    }
+
+    .hero-lead {
+      font-size: 1.02rem;
+      color: var(--text-secondary);
+      max-width: 650px;
+      margin-bottom: 1.65rem;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.85rem;
+    }
+
+    .credentials-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 1.15rem;
+      padding-top: 1.35rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .cred-item strong {
+      display: block;
+      font-size: 0.9rem;
+      color: var(--text-primary);
+    }
+
+    .cred-item span {
+      font-size: 0.8rem;
+      color: var(--text-secondary);
+    }
+
+    .hero-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      padding: 1.65rem;
+      box-shadow: var(--shadow-md);
+    }
+
+    .hero-card-art {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--bg-muted);
+      margin-bottom: 1.15rem;
+      position: relative;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .hero-card-art img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-card-caption {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
+
+    .hero-card-caption h3 {
+      font-size: 1.3rem;
+    }
+
+    .hero-card-caption a {
+      font-size: 0.82rem;
+      color: var(--accent-primary);
+      font-weight: 600;
+    }
+
+    /* Section Headers */
+    section {
+      padding: 3.8rem 0;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 1.5rem;
+      margin-bottom: 2.1rem;
+      flex-wrap: wrap;
+    }
+
+    .section-header h2 {
+      font-size: clamp(1.9rem, 3vw, 2.5rem);
+      color: var(--text-primary);
+    }
+
+    .section-header p {
+      color: var(--text-secondary);
+      max-width: 580px;
+      font-size: 0.95rem;
+    }
+
+    /* Filter Tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .filter-btn {
+      padding: 0.5rem 1.05rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      color: var(--text-secondary);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--accent-primary);
+      color: var(--accent-primary);
+    }
+
+    .filter-btn.active {
+      background: var(--text-primary);
+      color: #FFFFFF;
+      border-color: var(--text-primary);
+    }
+
+    /* Gallery Grid */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(285px, 1fr));
+      gap: 1.6rem;
+    }
+
+    .art-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .art-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .art-thumb {
+      position: relative;
+      aspect-ratio: 4 / 3;
+      background: var(--bg-muted);
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    .art-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+      display: block;
+    }
+
+    .art-card:hover .art-thumb img {
+      transform: scale(1.04);
+    }
+
+    .art-badge {
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      background: rgba(30, 29, 27, 0.85);
+      color: #FAF8F5;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      padding: 0.26rem 0.62rem;
+      border-radius: 4px;
+      text-transform: uppercase;
+    }
+
+    .art-body {
+      padding: 1.15rem 1.25rem 1.3rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .art-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 0.25rem;
+      color: var(--text-primary);
+    }
+
+    .art-meta {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.9rem;
+    }
+
+    .art-links {
+      margin-top: auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--border-subtle);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+
+    .link-action {
+      color: var(--accent-primary);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+    }
+
+    .link-action:hover {
+      text-decoration: underline;
+    }
+
+    /* Drive Folders Section */
+    .archive-section {
+      background: var(--bg-muted);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .folder-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+      gap: 1.15rem;
+    }
+
+    .folder-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 1.35rem;
+      transition: all 0.2s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+
+    .folder-card:hover {
+      border-color: var(--accent-primary);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .folder-tag {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent-primary);
+    }
+
+    .folder-card h3 {
+      font-size: 1.3rem;
+      color: var(--text-primary);
+    }
+
+    .folder-card p {
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+    }
+
+    .folder-cta {
+      margin-top: auto;
+      padding-top: 0.65rem;
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    /* Academic & Teaching Profile */
+    .cv-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(330px, 1fr));
+      gap: 1.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .cv-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: 10px;
+      padding: 1.75rem;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .cv-card h3 {
+      font-size: 1.45rem;
+      margin-bottom: 1rem;
+      padding-bottom: 0.65rem;
+      border-bottom: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+    }
+
+    .cv-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+
+    .cv-list li {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      padding-left: 1.1rem;
+      position: relative;
+    }
+
+    .cv-list li::before {
+      content: "•";
+      position: absolute;
+      left: 0;
+      color: var(--accent-primary);
+      font-weight: 700;
+    }
+
+    .cv-list strong {
+      color: var(--text-primary);
+    }
+
+    /* Exhibitions & Research Section */
+    .exhibition-section {
+      background: var(--bg-muted);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 1.5rem;
+    }
+
+    /* Share / Application Box */
+    .share-banner {
+      margin-top: 2rem;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-left: 4px solid var(--accent-primary);
+      border-radius: 10px;
+      padding: 1.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .share-banner h3 {
+      font-size: 1.45rem;
+      margin-bottom: 0.3rem;
+    }
+
+    .share-banner p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      max-width: 650px;
+    }
+
+    .copy-feedback {
+      font-size: 0.82rem;
+      color: #2E6F40;
+      font-weight: 600;
+      margin-left: 0.6rem;
+      display: none;
+    }
+
+    /* Footer */
+    footer {
+      background: #1E1D1B;
+      color: #E6DFD5;
+      padding: 3.2rem 0;
+    }
+
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 2.5rem;
+      align-items: start;
+    }
+
+    .footer-inner h3 {
+      color: #FFFFFF;
+      font-size: 1.65rem;
+      margin-bottom: 0.5rem;
+    }
+
+    .footer-inner p {
+      font-size: 0.88rem;
+      color: #C7BFB3;
+      line-height: 1.75;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      font-size: 0.88rem;
+    }
+
+    .footer-links a:hover {
+      color: #FFFFFF;
+      text-decoration: underline;
+    }
+
+    /* Lightbox Modal */
+    .modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(20, 19, 18, 0.9);
+      padding: 1.5rem;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .modal.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: var(--bg-surface);
+      max-width: 920px;
+      width: 100%;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      display: grid;
+      grid-template-columns: 1.35fr 0.85fr;
+    }
+
+    .modal-media {
+      background: #141312;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 360px;
+      max-height: 78vh;
+    }
+
+    .modal-media img {
+      max-width: 100%;
+      max-height: 78vh;
+      object-fit: contain;
+    }
+
+    .modal-info {
+      padding: 2rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 1.25rem;
+    }
+
+    .modal-close {
+      align-self: flex-end;
+      background: none;
+      border: 1px solid var(--border-subtle);
+      border-radius: 6px;
+      padding: 0.35rem 0.75rem;
+      cursor: pointer;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+
+    @media (max-width: 860px) {
+      .hero-grid, .modal-box, .footer-inner {
+        grid-template-columns: 1fr;
+      }
+      .modal-media {
+        max-height: 50vh;
+      }
+    }
+
+    @media print {
+      header, .filter-bar, .hero-cta, .share-banner, .modal {
+        display: none !important;
+      }
+      body {
+        background: #FFFFFF;
+      }
+      .art-card, .cv-card, .folder-card {
+        break-inside: avoid;
+        box-shadow: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-title">Dr. Muktanand Ramrao Nawghare</span>
+        <span class="brand-sub">Assistant Professor &bull; Visual Artist &bull; Ph.D. (Fine Arts)</span>
+      </a>
+      <nav>
+        <a href="#gallery">Artworks</a>
+        <a href="#archive">Drive Archive</a>
+        <a href="#cv">Academic CV</a>
+        <a href="#exhibitions">Exhibitions &amp; Awards</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="btn btn-outline" onclick="window.print()">Save / Print Portfolio PDF</button>
+        <a class="btn btn-primary" href="https://drive.google.com/drive/folders/1k9OXTWMdto3IuqLU8QJ3jPc-F6XMa0RV?usp=drive_link" target="_blank" rel="noopener">Full Drive Folder &#8599;</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="top" class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Fine Art Portfolio &amp; Curriculum Vitae &bull; ORCID: 0009-0001-8121-1234</span>
+        <h1>Dr. Muktanand Ramrao Nawghare</h1>
+        <div class="hero-hindi">डॉ. मुक्तानंद रामराव नवघरे &mdash; चित्रकार, कला प्राध्यापक एवं शोधकर्ता</div>
+        <p class="hero-lead">
+          Dedicated fine artist, educator, and researcher with a <strong>Ph.D. in Fine Arts</strong> from R.T.M. Nagpur University. Bridging traditional Indian artistic practices with modern interpretations across painting, intaglio printmaking, observational drawing, and psychoanalytic art research.
+        </p>
+        <div class="hero-cta">
+          <a href="#gallery" class="btn btn-primary">Explore Selected Artworks</a>
+          <a href="https://drive.google.com/drive/folders/1k9OXTWMdto3IuqLU8QJ3jPc-F6XMa0RV?usp=drive_link" target="_blank" rel="noopener" class="btn btn-outline">Open Complete Google Drive Portfolio &#8599;</a>
+          <a href="https://www.youtube.com/@AstheticsArt" target="_blank" rel="noopener" class="btn btn-outline">Art Lectures (@AstheticsArt) &#8599;</a>
+        </div>
+        <div class="credentials-strip">
+          <div class="cred-item">
+            <strong>Ph.D. (2022) &amp; M.F.A. (2009)</strong>
+            <span>R.T.M. Nagpur University, Nagpur</span>
+          </div>
+          <div class="cred-item">
+            <strong>Assistant Professor (2020&ndash;Present)</strong>
+            <span>Shri Kala Mahavidyalaya, Nagpur</span>
+          </div>
+          <div class="cred-item">
+            <strong>Visiting Lecturer (2024&ndash;2026)</strong>
+            <span>Govt. College of Art and Design, Nagpur</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="hero-card-art">
+          <img
+            src="https://drive.google.com/thumbnail?id=1okR1_-SXW-xFfwFr84wYvrHiIsntPFxe&sz=w1000"
+            alt="Inner Depth by Dr. Muktanand Ramrao Nawghare"
+            onerror="this.onerror=null; this.src=createArtPlaceholder('Inner Depth', 'Contemporary Painting (2020–2026)', '#8C4327');"
+          />
+        </div>
+        <div class="hero-card-caption">
+          <div>
+            <h3>Inner Depth</h3>
+            <p style="font-size:0.84rem; color:var(--text-secondary);">Featured Painting &bull; 2020&ndash;2026 Studio Series</p>
+          </div>
+          <a href="https://drive.google.com/file/d/1okR1_-SXW-xFfwFr84wYvrHiIsntPFxe/view?usp=drivesdk" target="_blank" rel="noopener">View High-Res &#8599;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Curated Gallery -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Curated Visual Catalogue</span>
+          <h2>Selected Artworks &amp; Studio Archive</h2>
+        </div>
+        <p>
+          Click any artwork to inspect medium details or open the original high-resolution file directly inside Google Drive.
+        </p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter artworks by medium">
+        <button class="filter-btn active" data-filter="all">All Works (16)</button>
+        <button class="filter-btn" data-filter="painting">Paintings (2020&ndash;2026)</button>
+        <button class="filter-btn" data-filter="graphic">Graphics &amp; Printmaking</button>
+        <button class="filter-btn" data-filter="sketch">Sketches &amp; Studies</button>
+        <button class="filter-btn" data-filter="early">Early Academic Works (2004&ndash;2013)</button>
+      </div>
+
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <!-- Complete Drive Folder Directory -->
+  <section id="archive" class="archive-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Direct Repository Access</span>
+          <h2>Organized Google Drive Portfolio Folders</h2>
+        </div>
+        <p>
+          For selection committees and curators: browse the complete chronological and medium-wise artwork folders directly in Google Drive.
+        </p>
+      </div>
+
+      <div class="folder-grid">
+        <a class="folder-card" href="https://drive.google.com/drive/folders/1UkRM-cPzneFi-vRtxZsVLbehHw_IiaT3" target="_blank" rel="noopener">
+          <span class="folder-tag">Recent Body of Work</span>
+          <h3>2020 &ndash; 2026</h3>
+          <p>Contemporary paintings, exhibition canvases, and recent studio explorations including <em>Inner Depth</em>.</p>
+          <span class="folder-cta">Open Folder in Drive &#8599;</span>
+        </a>
+
+        <a class="folder-card" href="https://drive.google.com/drive/folders/1AK-9DAfnaQDZ08_i8Vh8xIPF_To_UrG6" target="_blank" rel="noopener">
+          <span class="folder-tag">Printmaking &amp; Color</span>
+          <h3>Graphic &amp; Painting</h3>
+          <p>Intaglio etchings, relief prints, and dedicated painting sub-archive demonstrating printmaking mastery.</p>
+          <span class="folder-cta">Open Folder in Drive &#8599;</span>
+        </a>
+
+        <a class="folder-card" href="https://drive.google.com/drive/folders/1IXRlS8BBiC8VLup0sBCq80pi2J0_8Gjm" target="_blank" rel="noopener">
+          <span class="folder-tag">Observational Drawing</span>
+          <h3>Sketches</h3>
+          <p>Nature studies, object compositions, form analysis, and direct life-study drawings.</p>
+          <span class="folder-cta">Open Folder in Drive &#8599;</span>
+        </a>
+
+        <a class="folder-card" href="https://drive.google.com/drive/folders/1uh4YN3yHrUtWcNuG8g4VXM3y4LMz7xWJ" target="_blank" rel="noopener">
+          <span class="folder-tag">Foundational Series</span>
+          <h3>Old Sketches</h3>
+          <p>Extensive academic sketchbooks, compositional studies, and developmental drawings (2007&ndash;2021).</p>
+          <span class="folder-cta">Open Folder in Drive &#8599;</span>
+        </a>
+
+        <a class="folder-card" href="https://drive.google.com/drive/folders/1g5WApwBJ8A4aqAOpWtFKIAtO4WXypNdQ" target="_blank" rel="noopener">
+          <span class="folder-tag">Archival Collection</span>
+          <h3>2009 Archive</h3>
+          <p>Milestone artworks and foundational studio compositions from M.F.A. graduation year 2009.</p>
+          <span class="folder-cta">Open Folder in Drive &#8599;</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academic Qualifications, Teaching & Publications -->
+  <section id="cv">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Curriculum Vitae</span>
+          <h2>Academic Qualifications, Teaching &amp; Research</h2>
+        </div>
+        <p>
+          Complete academic record, university examination responsibilities, and peer-reviewed research publications.
+        </p>
+      </div>
+
+      <div class="cv-grid">
+        <div class="cv-card">
+          <h3>Teaching &amp; Professional Experience</h3>
+          <ul class="cv-list">
+            <li><strong>August 2020 &ndash; Present:</strong> Assistant Professor, <strong>Shri Kala Mahavidyalaya, Nagpur</strong>.</li>
+            <li><strong>July 2024 &ndash; May 2026:</strong> Visiting Lecturer, <strong>Govt. College of Art and Design, Nagpur</strong>.</li>
+            <li><strong>August 2009 &ndash; July 2013:</strong> Designer, <strong>Ekibeki Inc.</strong>, Nagpur Branch.</li>
+            <li><strong>Academic Memberships (2023):</strong> Vidyarthi Vikas Vibhag (R.T.M. Nagpur University) &amp; SCF-SC 2024 (SCERT, Pune, Maharashtra).</li>
+            <li><strong>Refresher Course (2026):</strong> <em>&ldquo;भारतीय भाषाओं में उच्च शिक्षा, अनुवाद और एआई&rdquo;</em>, Kendriya Hindi Sansthan (26/10/2026 &ndash; 07/11/2026).</li>
+          </ul>
+        </div>
+
+        <div class="cv-card">
+          <h3>Educational Qualifications &amp; Ph.D.</h3>
+          <ul class="cv-list">
+            <li><strong>Ph.D. in Fine Arts (2022):</strong> R.T.M. Nagpur University, Nagpur (Research Duration: Jan 2014 &ndash; Jan 2020; Guide: Dr. Shashikant Rewade).<br /><em>Thesis: &ldquo;भारतिय चित्रकलेतील शृंगारीक चित्रामागील मानसीकता&rdquo;</em></li>
+            <li><strong>Master of Fine Arts &ndash; M.F.A. (2009):</strong> Department of Fine Arts, R.T.M. Nagpur University, Nagpur (Gold Medalist).</li>
+            <li><strong>Bachelor of Fine Arts &ndash; B.F.A. (2006):</strong> R.T.M. Nagpur University, Nagpur.</li>
+            <li><strong>Art Teacher Diploma &ndash; A.T.D. (2002):</strong> Mumbai.</li>
+            <li><strong>Yoga Teacher &amp; Evaluator (2020):</strong> The Yoga Certification Board, Ministry of Ayush, Government of India.</li>
+          </ul>
+        </div>
+
+        <div class="cv-card">
+          <h3>Paper Setter &amp; University Examiner</h3>
+          <ul class="cv-list">
+            <li><strong>2025:</strong> History of Art Paper 1 (Painting) &ndash; B.F.A. 6th Semester, R.T.M. Nagpur University.</li>
+            <li><strong>2024:</strong> History of Art Paper 1 (Painting) &ndash; B.F.A. 3rd Semester, R.T.M. Nagpur University.</li>
+            <li><strong>2023:</strong> History of Art Paper 1 (Painting) &ndash; B.F.A. 1st Semester, R.T.M. Nagpur University.</li>
+            <li><strong>2022:</strong> History of Art Paper 1 (Painting) &ndash; B.F.A. 6th &amp; 8th Semester, R.T.M. Nagpur University.</li>
+            <li><strong>2020 &ndash; 2021:</strong> Examiner, Yoga Certification Board (Ministry of Ayush, Govt. of India) &amp; External Examiner, Mudra Yog Certification, Nagpur.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Peer-Reviewed Research Publications -->
+      <div class="cv-card">
+        <h3>Peer-Reviewed Research Publications (2018 &ndash; 2026)</h3>
+        <ul class="cv-list">
+          <li><strong>July 2026:</strong> <em>Manifestation of the Unconscious Mind in Western Painting from Sigmund Freud&rsquo;s Psychoanalytic Perspective: A Study of Selected Artists</em> &mdash; International Journal of Creative Research Thoughts (IJCRT), Vol. 14, Issue 7, pp. d149&ndash;d178.</li>
+          <li><strong>July 2026:</strong> <em>सिग्मंड फ्रॉइड दृष्टीकोन : सुप्त मनातील इच्छा आणि त्यांचे प्रकटीकरण</em> &mdash; International Journal of Versatile Research Analysis (IJVRA), Vol. 4, Issue 7, pp. d849&ndash;d858.</li>
+          <li><strong>June 2026:</strong> <em>Bhartiya Chitrakalet Manavi Sharirache Chitran: Saskrutik Ani Drushya Bhashecha Abhyas</em> &mdash; Worldwide International Inter Disciplinary Research Journal, Vol. II, Issue CXXXXVIII, pp. 142&ndash;462.</li>
+          <li><strong>June 2026:</strong> <em>A Freudian Perspective on Indian Painting: Manifestation of The Artist&rsquo;s Unconscious Mind</em> &mdash; International Journal of Innovative Science and Research Technology, Vol. 11, Issue 6.</li>
+          <li><strong>November 2025:</strong> <em>Bhartiya Swatantry Chalval Ani 20 vya Shatkalil Kala Pravahancha Prabhav</em> &mdash; Worldwide International Inter Disciplinary Research Journal, Vol. I, Issue CXXXII (11).</li>
+          <li><strong>February 2018:</strong> <em>Bhartiya Chitrakaletil Badlat Asalele Shrungarik Chitrakaletil Swarup</em> &mdash; Chronicle of Humanities and Cultural Studies (CHCS), Kalyan, Maharashtra, Vol. 4, Issue 2.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Exhibitions, Awards & Workshops -->
+  <section id="exhibitions" class="exhibition-section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="eyebrow">Artistic Recognition &amp; Studio Practice</span>
+          <h2>Awards, Solo &amp; Group Exhibitions, and Workshops</h2>
+        </div>
+        <p>
+          Over two decades of national and state-level exhibitions, solo shows, artist camps, and academic awards.
+        </p>
+      </div>
+
+      <div class="two-col">
+        <div class="cv-card">
+          <h3>Honors &amp; National / State Awards</h3>
+          <ul class="cv-list">
+            <li><strong>2017:</strong> Nagpur City Award, Kalanand Art Contest, Prafulla Dahanukar Art Foundation, Mumbai.</li>
+            <li><strong>2010:</strong> <strong>Gold Medal</strong> &mdash; Dr. Bhaghshri Surve Gold Medal Award, 97th R.T.M. Nagpur University Convocation.</li>
+            <li><strong>2010:</strong> Award of Excellence, Shlok Jawaharlal Darda Kala Akademi, Aurangabad.</li>
+            <li><strong>2009:</strong> Merit Certificate, 23rd All India Art Exhibition, South Central Zone Cultural Centre (SCZCC), Nagpur.</li>
+            <li><strong>2008:</strong> Merit Certificate, &lsquo;VARNIK&rsquo;, CISFA, Nagpur.</li>
+            <li><strong>2007:</strong> Kala Srujan Samman, 12th Kalavart International Art Festival, Ujjain.</li>
+            <li><strong>2004:</strong> <strong>1st Prize</strong>, First Maharashtra State Inter-University Cultural Youth Festival &lsquo;INDRADHANUSHYA&rsquo;, Mumbai.</li>
+            <li><strong>2001 &ndash; 2006:</strong> Multiple Annual Exhibition Awards &amp; Govt. Best Landscape Awards (&lsquo;Ritu Hirava&rsquo;), Govt. Chitrakala Mahavidyalaya, Nagpur.</li>
+          </ul>
+        </div>
+
+        <div class="cv-card">
+          <h3>Selected Exhibitions &amp; Artist Camps</h3>
+          <ul class="cv-list">
+            <li><strong>Solo Exhibition (2009):</strong> <em>Inscription</em>, Monsoon Bonanza, CISFA Ki Chhoti Gallery, Nagpur.</li>
+            <li><strong>Prestigious Group Shows:</strong> Lalit Kala Akademi (New Delhi, 2017 &amp; Guwahati, 2010); Jehangir Art Gallery (Mumbai, 2006 &amp; 2016); Birla Academy of Art &amp; Culture (Kolkata, 2008 &amp; 2010); Bajaj Art Gallery &amp; Pradarshak Art Gallery (Mumbai); International Mask Exhibition (Delhi, 2012).</li>
+            <li><strong>National &amp; State Participations:</strong> 113th, 116th &amp; 125th All India Annual Art Exhibitions (Bombay Art Society, Mumbai); 64th Rajya Kala Pradarshan (Maharashtra Directorate of Art, Mumbai, 2024); 16th&ndash;23rd All India Art Exhibitions (SCZCC, Nagpur); <em>Meghrang &ndash; Samvad Pavsashi</em> (Govt. College of Art &amp; Design, Nagpur, 2026).</li>
+            <li><strong>Workshops &amp; Artist Camps:</strong> <em>Vikasparv 2025</em> &amp; <em>Kalasarjan 2025</em> (Govt. College of Art &amp; Design, Nagpur); <em>Swadhinta Se Swatantrata Ki Aur</em> (Lalit Kala Akademi, New Delhi, 2022); 12th &amp; 13th Kalavart International Art Festivals (Ujjain); 3rd National Kala Kumbh (Dhanbad); CCRT &amp; SCZCC Workshops.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Application Ready Share Box -->
+      <div class="share-banner">
+        <div>
+          <h3>Ready for Job Applications &amp; Email Submissions</h3>
+          <p>
+            Copy your complete portfolio links (Live Website, Master Google Drive Portfolio, YouTube Channel, and ORCID ID) to paste directly into your application email.
+          </p>
+        </div>
+        <div>
+          <button class="btn btn-primary" onclick="copyPortfolioLinks()">Copy Portfolio &amp; Contact Links</button>
+          <span class="copy-feedback" id="copyFeedback">Copied to clipboard!</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container footer-inner">
+      <div>
+        <h3>Dr. Muktanand Ramrao Nawghare</h3>
+        <p>
+          Assistant Professor &bull; Visual Artist &bull; Fine Arts Researcher (Ph.D., M.F.A., B.F.A., A.T.D.)<br />
+          <strong>Address:</strong> 17, Sai Apartment, Banarjee Layout, Bhagwan Nagar, Nagpur &ndash; 440027, Maharashtra<br />
+          <strong>Phone:</strong> +91 7387003121 / +91 9860921318 &bull; <strong>Email:</strong> muktanawghare@gmail.com<br />
+          <strong>ORCID ID:</strong> 0009-0001-8121-1234
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="https://muktanawghare.github.io/art-portfolio/" target="_blank" rel="noopener">Online Portfolio Website &#8599;</a>
+        <a href="https://drive.google.com/drive/folders/1k9OXTWMdto3IuqLU8QJ3jPc-F6XMa0RV?usp=drive_link" target="_blank" rel="noopener">Master Google Drive Portfolio &#8599;</a>
+        <a href="https://drive.google.com/drive/folders/1UkRM-cPzneFi-vRtxZsVLbehHw_IiaT3" target="_blank" rel="noopener">Paintings Archive (2020&ndash;2026) &#8599;</a>
+        <a href="https://drive.google.com/drive/folders/1AK-9DAfnaQDZ08_i8Vh8xIPF_To_UrG6" target="_blank" rel="noopener">Graphics &amp; Printmaking Archive &#8599;</a>
+        <a href="https://www.youtube.com/@AstheticsArt" target="_blank" rel="noopener">YouTube Art Lectures: @AstheticsArt &#8599;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="modal" id="artModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-box">
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <div class="modal-info">
+        <div>
+          <button class="modal-close" onclick="closeModal()">Close &times;</button>
+          <span class="eyebrow" id="modalCategory" style="margin-top:1rem;">Category</span>
+          <h3 id="modalTitle" style="font-size:1.85rem; margin-bottom:0.4rem;">Artwork Title</h3>
+          <p id="modalMedium" style="font-size:0.9rem; color:var(--text-secondary); margin-bottom:1rem;"></p>
+          <p id="modalDesc" style="font-size:0.9rem; color:var(--text-primary);"></p>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:0.6rem;">
+          <a id="modalDriveLink" href="#" target="_blank" rel="noopener" class="btn btn-primary">Open Original File in Google Drive &#8599;</a>
+          <a id="modalFolderLink" href="#" target="_blank" rel="noopener" class="btn btn-outline">Browse Full Folder &#8599;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Curated Artworks mapped directly to Dr. Muktanand Nawghare's Google Drive repository
+    const artworks = [
+      {
+        title: "Inner Depth",
+        category: "painting",
+        categoryLabel: "Painting (2020–2026)",
+        year: "2020–2026",
+        medium: "Contemporary Painting on Canvas",
+        desc: "A contemplative exploration of inner psychological space, tonal depth, and expressive brushwork from the recent studio series.",
+        fileId: "1okR1_-SXW-xFfwFr84wYvrHiIsntPFxe",
+        folderUrl: "https://drive.google.com/drive/folders/1UkRM-cPzneFi-vRtxZsVLbehHw_IiaT3",
+        palette: "#8C4327"
+      },
+      {
+        title: "Studio Composition I (2022)",
+        category: "painting",
+        categoryLabel: "Painting (2020–2026)",
+        year: "2022",
+        medium: "Painting / Mixed Media Study",
+        desc: "Layered color harmonies and structural rhythm developed during the 2022 studio series.",
+        fileId: "1hXaKo_UxCqd6fatDHWpL8nIkgBvTPxRD",
+        folderUrl: "https://drive.google.com/drive/folders/1UkRM-cPzneFi-vRtxZsVLbehHw_IiaT3",
+        palette: "#3B596A"
+      },
+      {
+        title: "Figurative Study (2021)",
+        category: "painting",
+        categoryLabel: "Painting (2020–2026)",
+        year: "2021",
+        medium: "Painting Study",
+        desc: "Expressive form and spatial balance rooted in Indian narrative sensibility.",
+        fileId: "1mt9oxEgwdOtYWct5xdDrte9jtypCFfGV",
+        folderUrl: "https://drive.google.com/drive/folders/1UkRM-cPzneFi-vRtxZsVLbehHw_IiaT3",
+        palette: "#6D594A"
+      },
+      {
+        title: "Etching I",
+        category: "graphic",
+        categoryLabel: "Printmaking / Etching",
+        year: "Printmaking Series",
+        medium: "Intaglio Etching on Paper",
+        desc: "Fine tonal gradation and incised linework exploring texture and light through acid-bitten metal plate printing.",
+        fileId: "1uE3w2k0c8S6Nx3JJwoDC_L13sFj6QR6t",
+        folderUrl: "https://drive.google.com/drive/folders/1AK-9DAfnaQDZ08_i8Vh8xIPF_To_UrG6",
+        palette: "#2D3134"
+      },
+      {
+        title: "Etching II",
+        category: "graphic",
+        categoryLabel: "Printmaking / Etching",
+        year: "Printmaking Series",
+        medium: "Intaglio Etching on Paper",
+        desc: "Exploration of atmospheric shadow, cross-hatching, and surface grain in traditional printmaking.",
+        fileId: "1vOePK8A3xBhRpMWNdYM-XJnJWJetxAkp",
+        folderUrl: "https://drive.google.com/drive/folders/1AK-9DAfnaQDZ08_i8Vh8xIPF_To_UrG6",
+        palette: "#433E3B"
+      },
+      {
+        title: "Etching IV",
+        category: "graphic",
+        categoryLabel: "Printmaking / Etching",
+        year: "Printmaking Series",
+        medium: "Intaglio Print on Paper",
+        desc: "Dynamic contrast between deep velvety blacks and delicate etched contours.",
+        fileId: "1WR-evSw9A84-n3qTjFORj9LAWC9wumFg",
+        folderUrl: "https://drive.google.com/drive/folders/1AK-9DAfnaQDZ08_i8Vh8xIPF_To_UrG6",
+        palette: "#36383A"
+      },
+      {
+        title: "Graphic Print I",
+        category: "graphic",
+        categoryLabel: "Graphic Art",
+        year: "Printmaking Series",
+        medium: "Fine Art Print",
+        desc: "Bold compositional balance and graphic massing created in the printmaking studio.",
+        fileId: "1juGAYu7LrpP7r-PWNyFa9O6ZxMOS37Gn",
+        folderUrl: "https://drive.google.com/drive/folders/1AK-9DAfnaQDZ08_i8Vh8xIPF_To_UrG6",
+        palette: "#7A4434"
+      },
+      {
+        title: "Graphic Print III",
+        category: "graphic",
+        categoryLabel: "Graphic Art",
+        year: "Printmaking Series",
+        medium: "Fine Art Print",
+        desc: "Rhythmic interplay of positive and negative space in graphic printmaking.",
+        fileId: "1XGqymufG8iv0cx_VnDhxx0FkrQ3rBiYG",
+        folderUrl: "https://drive.google.com/drive/folders/1AK-9DAfnaQDZ08_i8Vh8xIPF_To_UrG6",
+        palette: "#52463E"
+      },
+      {
+        title: "Graphic Print V",
+        category: "graphic",
+        categoryLabel: "Graphic Art",
+        year: "Printmaking Series",
+        medium: "Fine Art Print",
+        desc: "Textural print study demonstrating plate preparation and tonal control.",
+        fileId: "1ig3VbFiiKlvmWv1q6ZAOnNZn8f2P6c5S",
+        folderUrl: "https://drive.google.com/drive/folders/1AK-9DAfnaQDZ08_i8Vh8xIPF_To_UrG6",
+        palette: "#4A5248"
+      },
+      {
+        title: "Object & Nature Study I",
+        category: "sketch",
+        categoryLabel: "Observational Drawing",
+        year: "Studio Study",
+        medium: "Pencil / Charcoal on Paper",
+        desc: "Direct observational rendering examining organic structure, light, and volume.",
+        fileId: "1oQiK9-bl-sb6JjWtFiz9XHt8a_4dwlGx",
+        folderUrl: "https://drive.google.com/drive/folders/1IXRlS8BBiC8VLup0sBCq80pi2J0_8Gjm",
+        palette: "#6B6359"
+      },
+      {
+        title: "Object & Nature Study II",
+        category: "sketch",
+        categoryLabel: "Observational Drawing",
+        year: "Studio Study",
+        medium: "Pencil / Charcoal on Paper",
+        desc: "Detailed study of natural forms and still-life proportion.",
+        fileId: "1Xxd9Z7u-57gnjtQBgp0SY8ZYxc54mrzX",
+        folderUrl: "https://drive.google.com/drive/folders/1IXRlS8BBiC8VLup0sBCq80pi2J0_8Gjm",
+        palette: "#5E584F"
+      },
+      {
+        title: "Nut & Bolt (Still Life Study)",
+        category: "sketch",
+        categoryLabel: "Observational Drawing",
+        year: "Studio Study",
+        medium: "Graphite on Paper",
+        desc: "Precision study of metallic form, perspective, and cast shadows.",
+        fileId: "11IaKR_8wWcp6VxkrDQds-T2qXInlAht2",
+        folderUrl: "https://drive.google.com/drive/folders/1IXRlS8BBiC8VLup0sBCq80pi2J0_8Gjm",
+        palette: "#4E4D4B"
+      },
+      {
+        title: "Lock & Key (Form Study)",
+        category: "sketch",
+        categoryLabel: "Observational Drawing",
+        year: "Studio Study",
+        medium: "Graphite on Paper",
+        desc: "Tonal drawing capturing surface weight, contour, and everyday object character.",
+        fileId: "1WHHKu6pmNueATbUiYYHEGGMN64gKWQnY",
+        folderUrl: "https://drive.google.com/drive/folders/1IXRlS8BBiC8VLup0sBCq80pi2J0_8Gjm",
+        palette: "#5A534C"
+      },
+      {
+        title: "Archival Composition I",
+        category: "early",
+        categoryLabel: "Early Academic Work",
+        year: "2007",
+        medium: "Drawing / Composition on Paper",
+        desc: "Foundational academic work illustrating classical compositional principles and figure-ground harmony.",
+        fileId: "1EpMfPiOQc-NcsbMCvowy3ragkGiSIZjf",
+        folderUrl: "https://drive.google.com/drive/folders/1uh4YN3yHrUtWcNuG8g4VXM3y4LMz7xWJ",
+        palette: "#7D5A44"
+      },
+      {
+        title: "Archival Composition III",
+        category: "early",
+        categoryLabel: "Early Academic Work",
+        year: "2007",
+        medium: "Drawing / Composition on Paper",
+        desc: "Expressive line and tonal modeling from the foundational studio archive.",
+        fileId: "1oN5i8bZfKLMKnM2Vun58iQcrHjh8Lcnz",
+        folderUrl: "https://drive.google.com/drive/folders/1uh4YN3yHrUtWcNuG8g4VXM3y4LMz7xWJ",
+        palette: "#694D3C"
+      },
+      {
+        title: "Archival Sketch Study (2012)",
+        category: "early",
+        categoryLabel: "Early Academic Work",
+        year: "2012",
+        medium: "Sketch on Paper",
+        desc: "Spontaneous observational sketch documenting posture, gesture, and spatial rhythm.",
+        fileId: "1fmg_BnqZqIEuS2CV89enaWO21CZ16vLQ",
+        folderUrl: "https://drive.google.com/drive/folders/1uh4YN3yHrUtWcNuG8g4VXM3y4LMz7xWJ",
+        palette: "#5C5349"
+      }
+    ];
+
+    function createArtPlaceholder(title, subtitle, colorHex) {
+      const svg = `
+        <svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+          <rect width="800" height="600" fill="#F2EDE4"/>
+          <rect x="28" y="28" width="744" height="544" fill="none" stroke="${colorHex}" stroke-width="2" stroke-opacity="0.35"/>
+          <circle cx="400" cy="245" r="64" fill="${colorHex}" fill-opacity="0.14"/>
+          <text x="400" y="252" font-family="Georgia, serif" font-size="22" fill="${colorHex}" text-anchor="middle" font-weight="bold">DR. M. R. NAWGHARE</text>
+          <text x="400" y="345" font-family="Georgia, serif" font-size="28" fill="#1E1D1B" text-anchor="middle" font-weight="bold">${title}</text>
+          <text x="400" y="382" font-family="sans-serif" font-size="16" fill="#57534E" text-anchor="middle">${subtitle}</text>
+          <text x="400" y="435" font-family="sans-serif" font-size="14" fill="${colorHex}" text-anchor="middle">Click to Open Full Resolution in Google Drive &#8599;</text>
+        </svg>`;
+      return "data:image/svg+xml;charset=UTF-8," + encodeURIComponent(svg);
+    }
+
+    const galleryGrid = document.getElementById("galleryGrid");
+
+    function renderGallery(filter = "all") {
+      const filtered = filter === "all" ? artworks : artworks.filter(item => item.category === filter);
+      galleryGrid.innerHTML = filtered.map((art) => {
+        const thumbUrl = `https://drive.google.com/thumbnail?id=${art.fileId}&sz=w800`;
+        const driveViewUrl = `https://drive.google.com/file/d/${art.fileId}/view?usp=drivesdk`;
+        const fallback = createArtPlaceholder(art.title, art.medium, art.palette);
+        return `
+          <article class="art-card">
+            <div class="art-thumb" onclick="openModal(${artworks.indexOf(art)})">
+              <span class="art-badge">${art.categoryLabel}</span>
+              <img src="${thumbUrl}" alt="${art.title}" loading="lazy" onerror="this.onerror=null; this.src='${fallback}';" />
+            </div>
+            <div class="art-body">
+              <h3 class="art-title">${art.title}</h3>
+              <div class="art-meta">${art.medium} &bull; ${art.year}</div>
+              <div class="art-links">
+                <span class="link-action" onclick="openModal(${artworks.indexOf(art)})">Inspect Details</span>
+                <a class="link-action" href="${driveViewUrl}" target="_blank" rel="noopener">Open in Drive &#8599;</a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    // Filter buttons
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        renderGallery(btn.dataset.filter);
+      });
+    });
+
+    // Lightbox Modal
+    const modal = document.getElementById("artModal");
+    function openModal(index) {
+      const art = artworks[index];
+      const thumbUrl = `https://drive.google.com/thumbnail?id=${art.fileId}&sz=w1200`;
+      const driveViewUrl = `https://drive.google.com/file/d/${art.fileId}/view?usp=drivesdk`;
+      const fallback = createArtPlaceholder(art.title, art.medium, art.palette);
+
+      const modalImg = document.getElementById("modalImg");
+      modalImg.src = thumbUrl;
+      modalImg.alt = art.title;
+      modalImg.onerror = function() {
+        this.onerror = null;
+        this.src = fallback;
+      };
+
+      document.getElementById("modalCategory").textContent = art.categoryLabel;
+      document.getElementById("modalTitle").textContent = art.title;
+      document.getElementById("modalMedium").textContent = `${art.medium} (${art.year})`;
+      document.getElementById("modalDesc").textContent = art.desc;
+      document.getElementById("modalDriveLink").href = driveViewUrl;
+      document.getElementById("modalFolderLink").href = art.folderUrl;
+
+      modal.classList.add("open");
+    }
+
+    function closeModal() {
+      modal.classList.remove("open");
+    }
+
+    modal.addEventListener("click", (e) => {
+      if (e.target === modal) closeModal();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeModal();
+    });
+
+    // Copy links helper for email applications
+    function copyPortfolioLinks() {
+      const text = [
+        "Dr. Muktanand Ramrao Nawghare — Fine Art Portfolio & Academic Links",
+        "• Online Portfolio Website: https://muktanawghare.github.io/art-portfolio/",
+        "• Master Artwork Portfolio (Google Drive): https://drive.google.com/drive/folders/1k9OXTWMdto3IuqLU8QJ3jPc-F6XMa0RV?usp=drive_link",
+        "• Art Lectures & Analysis (YouTube): https://www.youtube.com/@AstheticsArt",
+        "• ORCID ID: 0009-0001-8121-1234 | Phone: +91 7387003121 / 9860921318 | Email: muktanawghare@gmail.com"
+      ].join("\n");
+
+      navigator.clipboard.writeText(text).then(() => {
+        const fb = document.getElementById("copyFeedback");
+        fb.style.display = "inline";
+        setTimeout(() => { fb.style.display = "none"; }, 3000);
+      });
+    }
+
+    // Initial render
+    renderGallery("all");
+  </script>
+</body>
+</html>
