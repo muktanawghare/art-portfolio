@@ -922,6 +922,14 @@
         <a href="https://drive.google.com/drive/folders/1k9OXTWMdto3IuqLU8QJ3jPc-F6XMa0RV?usp=drive_link" target="_blank" rel="noopener">Master Google Drive Portfolio &#8599;</a>
         <a href="https://drive.google.com/drive/folders/1UkRM-cPzneFi-vRtxZsVLbehHw_IiaT3" target="_blank" rel="noopener">Paintings Archive (2020&ndash;2026) &#8599;</a>
         <a href="https://drive.google.com/drive/folders/1AK-9DAfnaQDZ08_i8Vh8xIPF_To_UrG6" target="_blank" rel="noopener">Graphics &amp; Printmaking Archive &#8599;</a>
+                <p style="margin: 0.8rem 0 1.2rem; color: #E6DFD5; line-height: 1.8;">
+          <strong>Ph.D., M.F.A. (Gold Medalist), B.F.A. (Painting)</strong> • UGC API Score: 89/100<br>
+          📞 <a href="tel:+917387003121" style="color: inherit; text-decoration: underline;">+91 7387003121</a> / 
+          <a href="tel:+919860921318" style="color: inherit; text-decoration: underline;">9860921318</a> &nbsp;|&nbsp; 
+          ✉️ <a href="mailto:muktanawghare@gmail.com" style="color: inherit; text-decoration: underline;">muktanawghare@gmail.com</a><br>
+          🔬 <strong>ORCID iD:</strong> <a href="https://orcid.org" target="_blank" style="color: inherit; text-decoration: underline;">0009-0001-8121-1234</a>
+        </p>
+
         <a href="https://www.youtube.com/@AstheticsArt" target="_blank" rel="noopener">YouTube: @AstheticsArt &#8599;</a>
       </div>
     </div>
@@ -1219,16 +1227,17 @@
     });
 
     // Copy links helper for email applications
-    function copyPortfolioLinks() {
+        function copyPortfolioLinks() {
       const text = [
-        "Dr. Muktanand Ramrao Nawghare — Fine Art Portfolio & Academic Links",
-        "• Master Artwork Portfolio (Google Drive): https://drive.google.com/drive/folders/1k9OXTWMdto3IuqLU8QJ3jPc-F6XMa0RV?usp=drive_link",
-        "• Recent Paintings (2020–2026): https://drive.google.com/drive/folders/1UkRM-cPzneFi-vRtxZsVLbehHw_IiaT3",
-        "• Graphics & Printmaking Archive: https://drive.google.com/drive/folders/1AK-9DAfnaQDZ08_i8Vh8xIPF_To_UrG6",
-        "• Art Lectures & Analysis (YouTube): https://www.youtube.com/@AstheticsArt"
+        "Dr. Muktanand Ramrao Nawghare (Ph.D., M.F.A. – Gold Medalist, B.F.A.)",
+        "Assistant Professor & Visual Artist • Nagpur, Maharashtra",
+        "Phone: (+91) 7387003121 / 9860921318 | Email: muktanawghare@gmail.com",
+        "ORCID iD: 0009-0001-8121-1234",
+        "• Web Portfolio & CV: https://github.io",
+        "• Master Artwork Portfolio (Google Drive): https://google.com",
+        "• Art Lectures & Analysis (YouTube): https://youtube.com"
       ].join("\n");
-
-      navigator.clipboard.writeText(text).then(() => {
+         navigator.clipboard.writeText(text).then(() => {
         const fb = document.getElementById("copyFeedback");
         fb.style.display = "inline";
         setTimeout(() => { fb.style.display = "none"; }, 3000);
